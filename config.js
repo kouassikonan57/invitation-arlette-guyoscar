@@ -20,7 +20,7 @@ window.INVITATION_CONFIG = {
   location: "Cité Ital, Bingerville",
 
   // Remplacer par le lien Google Maps exact
-  mapUrl: "https://maps.app.goo.gl/yfp9sb997eet3A9n9?g_st=aw",
+  mapUrl: "https://www.google.com/maps/place/5%C2%B020'34.2%22N+3%C2%B051'35.5%22W/@5.3428355,-3.8624311,17z/data=!3m1!4b1!4m4!3m3!8m2!3d5.3428355!4d-3.8598562?hl=fr&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
 
   // MUSIQUE
   // Exemple : assets/musique.mp3
@@ -41,4 +41,7 @@ window.INVITATION_CONFIG = {
 
   // WAVE
   wave: "07 77 00 42 16",
+
+  siteUrl: "https://invitation-arlette-guyoscar.vercel.app/",
+  shareText: "Vous êtes invités au mariage traditionnel d'Arlette & Guy Oscar · 09 janvier 2027 · Bingerville 💍",
 };
