@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#82977b" />
+    <meta
+      name="description"
+      content="Arlette et Guy Oscar vous invitent à célébrer leur mariage le 9 janvier 2027 à Bingerville."
+    />
+
+    <title>Arlette & Guy Oscar | Invitation de mariage</title>
+
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ÉCRAN DE CHARGEMENT -->
+    <div id="loader" class="loader">
+      <div class="loader-logo">A <span>&</span> G</div>
+      <p>Une belle histoire commence...</p>
+    </div>
+
+    <!-- COUVERTURE (ton visuel en fond) -->
+  <section id="cover" class="cover">
+    <!-- Ton visuel en fond -->
+    <div class="cover-bg" aria-hidden="true"></div>
+
+    <!-- Zone cliquable sur l'enveloppe du visuel -->
+    <button
+      id="envelope"
+      class="envelope-hotspot"
+      aria-label="Ouvrir l'invitation"
+    ></button>
+
+    <!-- Lettre animée qui sort de l'enveloppe -->
+    <div id="letterReveal" class="letter-reveal" aria-hidden="true">
+      <div class="letter-paper">
+        <div class="letter-inner">
+          <p class="letter-eyebrow">Invitation au mariage</p>
+          <div class="letter-monogram">A <span>&</span> G</div>
+          <p class="letter-names">Arlette <span>&</span> Guy Oscar</p>
+          <div class="letter-line"></div>
+          <p class="letter-date">09 · 01 · 2027</p>
+          <p class="letter-place">Cité Ital · Bingerville</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bouton texte discret en bas -->
+    <button id="openInvitation" class="open-hint">
+      Touchez l'enveloppe pour découvrir votre invitation
+    </button>
+  </section>
+
+    <!-- CONTENU DE L'INVITATION -->
+    <main id="mainContent" class="hidden">
+
+      <!-- PRÉSENTATION DES MARIÉS -->
+      <section id="welcome" class="welcome">
+        <div class="welcome-background"></div>
+        <div class="welcome-overlay"></div>
+
+        <div class="welcome-content reveal">
+          <p class="eyebrow light">LE BONHEUR SE PARTAGE</p>
+
+          <div class="welcome-monogram">A <span>&</span> G</div>
+
+          <h2>Arlette <span>&</span> Guy Oscar</h2>
+
+          <p class="welcome-description">
+            Deux cœurs, une histoire, une promesse et un avenir à construire
+            ensemble.
+          </p>
+
+          <div class="event-information">
+            <div>
+              <span class="information-icon">▦</span>
+              <span>09 janvier 2027</span>
+            </div>
+
+            <div>
+              <span class="information-icon">◷</span>
+              <span>12 heures</span>
+            </div>
+
+            <div>
+              <span class="information-icon">⌖</span>
+              <span>Cité Ital, Bingerville</span>
+            </div>
+          </div>
+
+          <button class="sound-button music-control">
+            ▶ Écouter notre musique
+          </button>
+        </div>
+      </section>
+
+      <!-- MOT DES MARIÉS -->
+      <section class="message-section section-padding reveal">
+        <p class="eyebrow">UNE HISTOIRE D'AMOUR</p>
+
+        <h2>Le début d'une nouvelle aventure</h2>
+
+        <div class="ornament">✧</div>
+
+        <p class="message-text">
+          L'amour nous a réunis et nous avons choisi de cheminer ensemble. Nous
+          serions profondément heureux de partager avec vous cette journée
+          exceptionnelle.
+        </p>
+
+        <p class="signature">Arlette & Guy Oscar</p>
+      </section>
+
+      <!-- COMPTE À REBOURS -->
+      <section class="countdown-section section-padding">
+        <p class="eyebrow light">LE GRAND JOUR APPROCHE</p>
+
+        <h2>Rendez-vous le 09 janvier 2027</h2>
+
+        <div class="countdown">
+          <div class="countdown-item">
+            <strong id="days">00</strong>
+            <span>Jours</span>
+          </div>
+
+          <div class="countdown-item">
+            <strong id="hours">00</strong>
+            <span>Heures</span>
+          </div>
+
+          <div class="countdown-item">
+            <strong id="minutes">00</strong>
+            <span>Minutes</span>
+          </div>
+
+          <div class="countdown-item">
+            <strong id="seconds">00</strong>
+            <span>Secondes</span>
+          </div>
+        </div>
+
+        <p id="countdownMessage" class="countdown-message"></p>
+      </section>
+
+      <!-- DRESS CODE -->
+      <section id="dresscode" class="feature-section section-padding">
+        <div class="feature-image reveal">
+          <img
+            src="assets/dress-code.jpg"
+            alt="Illustration de tenues traditionnelles africaines"
+          />
+        </div>
+
+        <div class="feature-content reveal">
+          <p class="eyebrow">ÉLÉGANCE & TRADITION</p>
+
+          <div class="ornament">✧</div>
+
+          <h2>Dress code</h2>
+
+          <h3>Tenues traditionnelles</h3>
+
+          <p>
+            Pour célébrer cette belle journée dans une ambiance élégante et
+            chaleureuse, nous vous invitons à porter vos plus belles tenues
+            traditionnelles.
+          </p>
+
+          <div class="color-palette">
+            <span class="color-brown"></span>
+            <span class="color-green"></span>
+            <span class="color-white"></span>
+          </div>
+
+          <small>Marron · Vert doux · Blanc ivoire</small>
+        </div>
+      </section>
+
+      <!-- LOCALISATION -->
+      <section
+        id="location"
+        class="feature-section location-section section-padding"
+      >
+        <div class="feature-content reveal">
+          <p class="eyebrow">RETROUVONS-NOUS</p>
+
+          <div class="ornament">⌖</div>
+
+          <h2>Localisation</h2>
+
+          <h3>Cité Ital, Bingerville</h3>
+
+          <p>
+            Nous avons hâte de vous accueillir pour partager ce moment
+            inoubliable avec vous.
+          </p>
+
+          <p class="location-detail">
+            Samedi 09 janvier 2027<br />
+            À partir de 12 h 00
+          </p>
+
+          <a
+            id="gpsButton"
+            class="primary-button"
+            href="#"
+            target="_blank"
+            rel="noopener"
+          >
+            Voir l'itinéraire GPS ↗
+          </a>
+        </div>
+
+        <div class="feature-image reveal">
+          <img
+            src="assets/localisation.jpg"
+            alt="Illustration d'un cadre de réception de mariage"
+          />
+        </div>
+      </section>
+
+      <!-- MUSIQUE -->
+      <section class="music-section section-padding">
+        <div class="music-decoration">♫</div>
+
+        <p class="eyebrow light">UNE DOUCE MÉLODIE</p>
+
+        <h2>La musique de notre bonheur</h2>
+
+        <p>
+          Laissez-vous emporter par cette mélodie qui accompagne notre belle
+          histoire.
+        </p>
+
+        <button class="light-button music-control">
+          ▶ Écouter / Mettre en pause
+        </button>
+
+        <audio id="weddingMusic" preload="none" loop></audio>
+      </section>
+
+      <!-- GUIDE CADEAUX -->
+      <section id="gifts" class="gift-section section-padding">
+        <div class="feature-image reveal">
+          <img
+            src="assets/cadeaux.jpg"
+            alt="Illustration élégante de cadeaux de mariage"
+          />
+        </div>
+
+        <div class="feature-content reveal">
+          <p class="eyebrow">UNE ATTENTION PARTICULIÈRE</p>
+
+          <div class="ornament">♡</div>
+
+          <h2>Guide pour les cadeaux</h2>
+
+          <p>
+            Votre présence à nos côtés est notre plus beau cadeau. Pour ceux qui
+            souhaitent nous témoigner une attention particulière, voici nos
+            coordonnées.
+          </p>
+
+          <div class="payment-box">
+            <div class="payment-information">
+              <strong>Orange Money</strong>
+              <span id="orangeNumber">07 77 00 42 16</span>
+            </div>
+
+            <button class="copy-button" data-copy="orangeNumber">Copier</button>
+          </div>
+
+          <div class="payment-box">
+            <div class="payment-information">
+              <strong>Wave</strong>
+              <span id="waveNumber">07 77 00 42 16</span>
+            </div>
+
+            <button class="copy-button" data-copy="waveNumber">Copier</button>
+          </div>
+
+          <small>Merci pour votre délicate attention.</small>
+        </div>
+      </section>
+
+      <!-- CONFIRMATION DE PRÉSENCE -->
+      <section id="rsvp" class="rsvp-section section-padding">
+        <div class="rsvp-card reveal">
+          <p class="eyebrow">VOTRE PRÉSENCE COMPTE POUR NOUS</p>
+
+          <div class="ornament">✉</div>
+
+          <h2>Confirmer votre présence</h2>
+
+          <p>
+            Nous serions ravis de vous compter parmi nos invités. Merci de nous
+            confirmer votre présence.
+          </p>
+
+          <a
+            id="rsvpButton"
+            class="primary-button"
+            href="#"
+            target="_blank"
+            rel="noopener"
+          >
+            Je confirme ma présence
+          </a>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact-section">
+        <div>
+          <span>✉</span>
+          <strong>Nous écrire</strong>
+          <a id="emailLink" href="mailto:kangaharlette225@gmail.com">
+            kangaharlette225@gmail.com
+          </a>
+        </div>
+
+        <div>
+          <span>☎</span>
+          <strong>Nous contacter</strong>
+          <a id="phoneLink" href="tel:+2250777004216"> 07 77 00 42 16 </a>
+        </div>
+      </section>
+
+      <!-- FIN DE L'INVITATION -->
+      <footer class="footer">
+        <div class="footer-heart">♡</div>
+
+        <p class="eyebrow light">AVEC TOUTE NOTRE AFFECTION</p>
+
+        <h2>Arlette <span>&</span> Guy Oscar</h2>
+
+        <p>
+          Merci de faire partie de notre bonheur.<br />
+          Au plaisir de célébrer avec vous !
+        </p>
+
+        <button id="returnEnvelope" class="return-button">
+          ↶ Retour à l'enveloppe
+        </button>
+
+        <small>09 · 01 · 2027</small>
+      </footer>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
